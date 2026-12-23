@@ -115,7 +115,7 @@ Rollback: move the live rows back, drop the new table, rename `_Arc` back, drop 
 | 01 | Table sizes | any time, read-only | done |
 | 02 | Server checks | any time, read-only | done |
 | 03 | `03a` backup, `03b` memory + growth, `03c` parallelism, `03_Rollback` | window; 03c a few days after 03b | written, not run |
-| - | `06_Search_Timeout_sp_Searchlist2.sql` + `06_Rollback_sp_Searchlist2.sql`: Result Search TIMEOUT, date filter, installs off | backup first, quiet time | written 2026-12-23, tested on synthetic data, not run |
+| - | `06_Search_Timeout_sp_Searchlist2.sql` + `06_Rollback_sp_Searchlist2.sql`: Result Search TIMEOUT, date filter, installs off | backup first, quiet time | written 2026-12-23, works on the dev laptop's database, not run at the client |
 | 04 | Clustered indexes on small tables (+ rollback) | window | to write |
 | 05 | Clustered indexes on mid-size tables, one file each (+ rollback) | window, one per night | to write |
 | 06 | tbLabInstrumentRequest2 split, view and aging job (+ rollback) | window, after the lab's OK | to write |
