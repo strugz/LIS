@@ -818,22 +818,22 @@ End Function
 Private Sub ResolveSignature(rpt As CRAXDRT.Report, arrDet() As String, ByVal which As Integer, _
                              secIdx As Integer, objIdx As Integer, fldIdx As Integer)
 Dim nS As Integer, nO As Integer, nF As Integer
-Dim iS As Integer, iO As Integer, iF As Integer
+Dim idxS As Integer, idxO As Integer, idxF As Integer
 Dim i As Integer
 Dim objName As String
 secIdx = 0: objIdx = 0: fldIdx = 0
 On Error GoTo resolveFailed
 nS = 2 + which: nO = 4 + which: nF = 6 + which
-iS = 8 + which: iO = 10 + which: iF = 12 + which
+idxS = 8 + which: idxO = 10 + which: idxF = 12 + which
 ' 1. Saved indexes (written by Forms Manager on Crystal 10)
-If UBound(arrDet) >= iF Then
-    If Val(arrDet(iS)) > 0 And Val(arrDet(iO)) > 0 And Val(arrDet(iF)) > 0 Then
-        If Val(arrDet(iS)) <= rpt.Sections.Count Then
-            With rpt.Sections(CInt(Val(arrDet(iS)))).ReportObjects
-                If Val(arrDet(iO)) <= .Count And Val(arrDet(iF)) <= .Count Then
-                    secIdx = CInt(Val(arrDet(iS)))
-                    objIdx = CInt(Val(arrDet(iO)))
-                    fldIdx = CInt(Val(arrDet(iF)))
+If UBound(arrDet) >= idxF Then
+    If Val(arrDet(idxS)) > 0 And Val(arrDet(idxO)) > 0 And Val(arrDet(idxF)) > 0 Then
+        If Val(arrDet(idxS)) <= rpt.Sections.Count Then
+            With rpt.Sections(CInt(Val(arrDet(idxS)))).ReportObjects
+                If Val(arrDet(idxO)) <= .Count And Val(arrDet(idxF)) <= .Count Then
+                    secIdx = CInt(Val(arrDet(idxS)))
+                    objIdx = CInt(Val(arrDet(idxO)))
+                    fldIdx = CInt(Val(arrDet(idxF)))
                     Exit Sub
                 End If
             End With
