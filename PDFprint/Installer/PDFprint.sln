@@ -1,0 +1,20 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Blend for Visual Studio 15
+VisualStudioVersion = 15.0.28307.572
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{73393D18-DAC4-11D1-88FC-0000F8064EBB}") = "PDFPrint", "..\..\..\Documents\Visual Studio Projects\VBInstaller2\VBInstaller2.wip", "{190336AF-A776-4AAC-A99A-605A2B4837C3}"
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {96FCF2D0-8971-41CB-8988-2495722C63BE}
+	EndGlobalSection
+	GlobalSection(LocalDeployment) = postSolution
+		StartupProject = {00000000-0000-0000-0000-000000000000}
+	EndGlobalSection
+	GlobalSection(BuildOrder) = postSolution
+		0 = {190336AF-A776-4AAC-A99A-605A2B4837C3}
+	EndGlobalSection
+EndGlobal

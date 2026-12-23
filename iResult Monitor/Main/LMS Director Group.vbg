@@ -1,0 +1,4 @@
+VBGROUP 5.0
+StartupProject=iResultMon.vbp
+Project=..\..\LMSwebservices\LMSwebservices.vbp
+Project=..\PROC_iResult\PROC_iResult.vbp

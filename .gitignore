@@ -1,0 +1,69 @@
+# Allow list: everything is ignored unless it is a known source type.
+# This folder also holds patient messages, logs, databases and passwords. Never use "git add -f".
+*
+!*/
+
+# VB6
+!*.bas
+!*.cls
+!*.frm
+!*.frx
+!*.ctl
+!*.ctx
+!*.vbp
+!*.vbg
+!*.res
+!*.RES
+!*.manifest
+
+# .NET
+!*.cs
+!*.csproj
+!*.sln
+!*.resx
+!*.settings
+
+# SQL, tools, docs
+!*.sql
+!*.py
+!*.md
+!/.gitignore
+!/.gitattributes
+!/.graphifyignore
+
+# Runtime data and logs: patient data
+HostSpooler/
+REQSPOOLER/
+MsgLog/
+ComTransLog/
+ErrorLog/
+LOG/
+Logs/
+dxctrace/
+hostorder/
+SampleMessages/
+
+# Secrets and customer letters
+Passwords*
+Settings.dat
+CGH/
+# Has a hospital database password in the designer
+/LIS Main Application/Host Plugins/CF_MCBO/Form1.frm
+*Maintenance Letter*
+Incident Report*
+
+# Backups, developer-machine copies, builds, generated files
+/_branches/
+/_deploy/
+/graphify-out/
+/.claude/settings.local.json
+Backup/
+BackUp/
+New Folder/
+*-Luis-PC*
+*-L-WRFABROA*
+* - Copy*
+bin/
+obj/
+packages/
+node_modules/

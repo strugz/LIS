@@ -1,0 +1,2 @@
+# Keep every file byte for byte: VB6 is Windows-1252 + CRLF, the schema is UTF-16.
+* -text

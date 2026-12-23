@@ -1,0 +1,55 @@
+# graphify ignore rules for the LIS workspace (gitignore syntax)
+# VB6 (.bas/.cls/.frm/.ctl/.vbp), SQL and Crystal .rpt are handled by
+# tools/vb6_graph_extract.py — graphify's own parser misreads .cls as Apex.
+*.cls
+*.sql
+
+# Runtime data / logs — HL7/ASTM spooler messages may contain patient data (PHI)
+*.txt
+*.log
+**/HostSpooler/
+**/REQSPOOLER/
+**/MsgLog/
+**/ComTransLog/
+**/ErrorLog/
+**/LOG/
+**/Logs/
+**/dxctrace/
+**/hostorder/
+**/SampleMessages/
+
+# Secrets / customer correspondence
+**/Passwords.txt
+**/LIS Simulator/CGH/
+*Maintenance Letter*
+
+# Developer-machine copies, backups, build output
+*-Luis-PC*
+*-L-WRFABROA*
+**/Backup/
+**/New Folder/
+**/* - Copy/
+**/obj/
+**/bin/
+**/Installer/
+
+# Vendored web assets and images
+**/RESOURCES/
+**/Images/
+**/IMAGES/
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.ico
+*.svg
+*.html
+*.HTML
+*.pdf
+
+# Tooling and generated docs
+tools/
+.claude/
+CLAUDE.md
+README.md
